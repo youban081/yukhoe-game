@@ -4,7 +4,7 @@
 
 ## [게임 다운로드](https://github.com/youban081/yukhoe-game/releases/latest)
 
-1. `YukhoeGame-v2.1.0-win64.zip`을 받습니다. (`Source code`는 게임이 아닙니다)
+1. `YukhoeGame-v2.2.0-win64.zip`을 받습니다. (`Source code`는 게임이 아닙니다)
 2. 압축을 폴더째로 풉니다.
 3. `YukhoeGame.exe`를 실행합니다.
 
